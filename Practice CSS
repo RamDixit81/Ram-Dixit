@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Hello, World</title>
+
+    <style>
+
+        .div1 {
+            background-color: pink;
+            height: 300px;
+            display: flex;
+            flex-direction: column;
+            justify.content: center;
+            align-items: center;
+            padding: 20px;
+            border: 10px  solid orange;
+            margin: 20px;
+            border-radius: 250px;
+        }
+
+        p {
+            background-color: purple;
+            width: 200px;
+            height: 50px;
+            box-sizing: boarder-box;
+            text-align: center;
+            border-radius: 250px;
+            padding: 30px;
+        }
+
+        .div2 {
+            background-color: orange;
+            width: 50px;
+            height: 50px;
+            border-radius: 20px;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+
+    </style>
+</head>
+
+<body>
+
+    <div class="div1">
+        <p>Hello, world.</p>
+        <div class="div2">Hii</div>
+
+        <p>This is hello world.</p>
+
+    </div>
+
+</body>
+</html>
